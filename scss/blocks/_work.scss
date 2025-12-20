@@ -1,0 +1,50 @@
+// work section start 
+.work {
+    height: 453px;
+    padding: 178px 0 166px ;
+    background-image: url(../../images/work-bg.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: cover;
+    z-index: -10;
+    
+    position: relative;
+    &::before{
+        content: "";
+        width: 769px;
+        height: 453px;
+        z-index: -5;
+        position: absolute;
+        left: 0;
+        top: 0;
+        background-image: url(../../images/work-after.png);
+        background-repeat: no-repeat;
+        background-size:100%;
+    }
+}
+.work__title-wrapper{
+    width: 362px;
+    margin-left: 90px;
+}
+.work__title {
+    @include textStyle($CLR:white, $FS:48px, $FW:600, $LH:135%, $MB:0px); 
+}
+@media(max-width:860px){
+    .work {
+        height: 284px;
+        background-image: url(../../images/work-bg2.png);
+        position: static;
+        &::before{
+            position: static;
+            background-size:hidden;
+        }
+    }
+    .work__title-wrapper{
+        display: none;
+    }
+}
+@media(max-width:600px){
+    .work-section{
+        display: none;
+    }
+}

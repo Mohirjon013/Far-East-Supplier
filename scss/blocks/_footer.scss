@@ -1,0 +1,88 @@
+// Footer start 
+.site-footer {
+    padding: 60px 0 30px;
+    background-color: #0B7572;
+}
+.footer{
+    @include display($items:start, $justify:space-between, $gap:15px);
+}
+.footer__logo {
+    @include textStyle($CLR:white, $FS:60px, $FW:600, $LH:150%, $MB:0px);
+}
+.footer__link-wrapper {
+    @include display($items:start, $justify:space-between, $gap:80px);
+}
+.footer__list  {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.footer__item > a{
+    @include textStyle($CLR:white, $FS:13px, $FW:600, $LH:150%, $MB:0px);
+}
+.footer__icon-content {
+    @include display($items:start, $justify:start, $gap:14px);
+}
+.footer__right-wrapper > a {
+    margin-top: 32px;
+    display: block;
+    text-transform: uppercase;
+    @include textStyle($CLR:white, $FS:13px, $FW:600, $LH:150%, $MB:32px);
+}
+.footer__right-wrapper > button {
+    max-width: 270px;
+    padding: 8px;
+    background-color: #FF9619;
+    border: none;
+    outline: none;
+    @include textStyle($CLR:white, $FS:13px, $FW:600, $LH:150%, $MB:0px);
+}
+.footer__right-wrapper > button > img{
+    margin-left: 14px;
+}
+.footer__bottom-text{
+    margin-top: 35px;
+}
+.footer__bottom-text > p {
+    text-align: center;
+    @include textStyle($CLR:white, $FS:15px, $FW:600, $LH:150%, $MB:0px);
+}
+
+// ---------Mobile start 
+@media(max-width:685px){
+    .site-footer {
+        padding: 15px 0 30px;
+    }
+    .footer{
+        text-align: left;
+        flex-direction: column;
+        @include display($items:start, $justify:start, $gap:30px);
+    }
+    .footer__logo {
+        @include textStyle($CLR:white, $FS:20px, $FW:600, $LH:150%, $MB:0px);
+    }
+    .footer__link-wrapper {
+        @include display($items:start, $justify:start, $gap:60px);
+    }
+    .footer__list  {
+        gap: 27px;
+    }
+    .footer__right-wrapper {
+        padding-top: 60px;
+    }
+    .footer__right-wrapper > button {
+        width: 270px;
+        padding: 8px 0;
+        background-color: #FF9619;
+        border: none;
+        outline: none;
+        @include textStyle($CLR:white, $FS:13px, $FW:600, $LH:150%, $MB:0px);
+    }
+
+}
+@media(max-width:320px){
+    .footer__right-wrapper > button {
+        width: 100%;
+        padding: 8px;
+    }
+}

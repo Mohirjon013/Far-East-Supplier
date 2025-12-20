@@ -1,0 +1,95 @@
+// Hero section start 
+.site-hero {
+    padding: 100px 0 67px;
+}
+.hero {
+    @include display($items:center, $justify:space-between, $gap:6px);
+}
+.hero__content-wrapper {
+    width: 520px;
+}
+.hero__title {
+    @include textStyle($CLR:#363738, $FS:52px, $FW:600, $LH:125%, $MB:40px);
+}
+.hero__text {
+    @include textStyle($CLR:#6B6B6C, $FS:15px, $FW:400, $LH:150%, $MB:40px);
+}
+.hero__link {
+    @include textStyle($CLR:#363738, $FS:16px, $FW:700, $LH:150%, $MB:00px);
+    font-family: 'PT Sans';
+    border-bottom: 3px solid #FFCE50;
+}
+.hero__img2, .hero__img3{
+    display: none;
+}
+
+// ---------- Tablet start 
+@media(max-width:1110px){
+    .hero__img{
+        width: 500px;
+        height: 400px;
+    }
+}
+@media(max-width:980px){
+    .hero__img{
+        width: 450px;
+        height: 350px;
+    }
+}
+@media(max-width:910px){
+    .site-hero {
+        padding: 110px 0 40px;
+    }
+    .hero {
+        flex-direction: column;
+        @include display($items:center, $justify:center, $gap:73px);
+    }
+    .hero__content-wrapper {
+        width: 690px;
+        text-align: center;
+    }
+    .hero__title {
+        @include textStyle($CLR:#363738, $FS:44px, $FW:600, $LH:125%, $MB:40px);
+    }
+    .hero__img{
+        display: none;
+    }
+    .hero__img2{
+        display: block;
+    }
+}
+
+// ---------- Mobile start 
+@media(max-width:720px){
+    .site-hero {
+        padding: 75px 0 56px;
+    }
+    .hero {
+        flex-direction: column;
+        @include display($items:center, $justify:start, $gap:40px);
+    }
+    .hero__content-wrapper {
+        width: 335px;
+        text-align: left;
+    }
+    .hero__title {
+        @include textStyle($CLR:#363738, $FS:28px, $FW:600, $LH:125%, $MB:40px);
+    }
+    .hero__img2{
+        display: none;
+    }
+    .hero__img3{
+        display: block;
+    }
+}
+@media(max-width:460px){
+    .hero__content-wrapper {
+        width: 100%;
+    }
+}
+@media(max-width:350px){
+    .hero__img3{
+       width: 300px;
+       height: 200px;
+    }
+}

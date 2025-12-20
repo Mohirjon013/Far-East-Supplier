@@ -1,0 +1,50 @@
+// lorem section start 
+.lorem-section {
+    padding: 72px 0 120px;
+}
+.lorem__list {
+    flex-wrap: wrap;
+    @include display($items:center, $justify:space-between, $gap:20px);
+    row-gap: 62px;
+}
+.lorem__item {
+    @include display($items:center, $justify:start, $gap:40px);
+}
+.lorem__list-box {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #E9E9EC;
+    @include display($items:center, $justify:center, $gap:0px);
+}
+.lorem__list-content {
+    width: 290px;
+}
+.lorem__list-content > h2{
+    @include textStyle($CLR:#363738, $FS:20px, $FW:600, $LH:135%, $MB:16px);
+}
+.lorem__list-content > p{
+    @include textStyle($CLR:#6B6B6C, $FS:16px, $FW:400, $LH:150%, $MB:0px);
+    
+}
+@media(max-width:880px){
+    .lorem-section {
+        padding: 80px 0 70px;
+    }
+    .lorem__list {
+        flex-direction: column;
+        @include display($items:center, $justify:center, $gap:0px);
+        row-gap: 49px;
+    }
+    .lorem__item {
+        gap: 48px;
+    }
+    .lorem__list-content {
+        width: 390px;
+    }
+}
+@media(max-width:605px){
+    .lorem-section {
+       display: none;
+    }
+}
